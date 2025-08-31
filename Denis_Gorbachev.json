@@ -1,0 +1,123 @@
+{
+  "basics": {
+    "name": "Denis",
+    "surname": "Gorbachev",
+    "label": "QA Engineer",
+    "email": "8141816@gmail.com",
+    "phone": "+375298141816",
+    "location": "Minsk",
+    "profiles": [
+      {
+        "network": "LinkedIn",
+        "url": "https://www.linkedin.com/in/denis-gorbachev-560635234/"
+      },
+      {
+        "network": "GitHub",
+        "url": "https://github.com/Garrett-Donowan"
+      }
+    ],
+    "summary": "I have experience in sales and purchases of technological equipment with representatives from different countries. I am conscientious about the fulfilment of the tasks, I make independent decisions, I seek and find a solution in non-standard situations. I am able to work in a team. As a colleague I am benevolent, as an employee, I can listen and hear the leader."
+  },
+  "skills": {
+    "technical": [
+      "Manual Testing: Functional & Non-functional Testing, Regression, Smoke, and Sanity Testing",
+      "Test Documentation: Test Cases, Checklists, Bug Reports",
+      "Bug Tracking: Jira, YouTrack",
+      "Test Automation Basics: Charles Proxy, Postman",
+      "Agile/Scrum",
+      "Python",
+      "Django",
+      "HTML",
+      "SQL",
+      "CSS",
+      "Bootstrap",
+      "Linux",
+      "Git",
+      "API Testing",
+      "DevTools",
+      "Test Plans"
+    ],
+    "languages": [
+      {
+        "language": "English",
+        "fluency": "B2 – Upper Intermediate"
+      },
+      {
+        "language": "Polish",
+        "fluency": "A2 - Pre-Intermediate"
+      }
+    ]
+  },
+  "work": [
+    {
+      "company": "JSC \"Belpromimpex\"",
+      "position": "Lead design engineer",
+      "startDate": "2015-08",
+      "endDate": null,
+      "summary": "Search for new customers, supplier management, business correspondence with foreign partners (Europe, CIS) on procurement matters. Placement of orders, supply supervision, document arranging for customs clearance and certification, verification of shipping documents, preparation and approval of contracts.",
+      "highlights": [
+        "Increase sales by 25% by developing the technical documentation and automatization of the process of commercial sales.",
+        "Reduce the terms of delivery of goods to the final customer in 30% by finding a new supplier.",
+        "The new strategy has helped to get more than 40% of the market of Belarus."
+      ]
+    },
+    {
+      "company": "Educational Center Belhard Academy",
+      "position": "Trainee",
+      "startDate": "2025-06",
+      "endDate": "2025-07",
+      "summary": "Software testing course",
+      "highlights": [
+        "Performed functional, regression, and UI testing on applications.",
+        "Identified, documented, and reported defects using Jira.",
+        "Created test cases, checklists, and test plans based on requirements.",
+        "Practiced writing clear bug reports with steps to reproduce.",
+        "Jira (bug tracking) | Postman (API testing basics)/DevTools (element inspection).",
+        "SQL (simple queries for data validation)."
+      ]
+    },
+    {
+      "company": "Educational Center for Programming and High Tech (IT-Academy)",
+      "position": "Trainee",
+      "startDate": "2022-01",
+      "endDate": "2022-04",
+      "summary": "Comprehensive course on web application development with Python",
+      "highlights": [
+        "Create simple blog app with system of comments with Django and Python.",
+        "This blog app uses SQLite database.",
+        "Web interface of blog app uses bootstrap."
+      ]
+    }
+  ],
+  "education": [
+    {
+      "institution": "Educational Center Belhard Academy",
+      "area": "Software testing course",
+      "startDate": "2025-06",
+      "endDate": "2025-07"
+    },
+    {
+      "institution": "Educational Center for Programming and High Tech (IT-Academy)",
+      "area": "Web application development with Python",
+      "certificateUrl": "https://bit.ly/3kFEMXO",
+      "startDate": "2022-01",
+      "endDate": "2022-04"
+    },
+    {
+      "institution": "Polotsk State University",
+      "area": "Faculty of Machine building, Technology of machine building",
+      "startDate": "2010-09",
+      "endDate": "2015-07"
+    }
+  ],
+  "additionalInformation": {
+    "professionalInterests": [
+      "habr.com",
+      "ixbt.com",
+      "Ray Bradbury \"Fahrenheit 451\"",
+      "Grokking Algorithms - Aditya Y. Bhargava"
+    ],
+    "militaryStatus": "retired",
+    "references": "https://drive.google.com/file/d/15p9bcrDMhJD03fTF-yxnPG-DqNO0ihEQ/view?usp=drive_link"
+  }
+}
